@@ -7,8 +7,8 @@ cask "dora-ssr" do
   desc "Game engine for rapid game development"
   homepage "https://www.dora-ssr.net/"
 
-  depends_on :macos
   depends_on arch: :arm64
+  depends_on :macos
 
   app "Dora.app", target: "Dora SSR.app"
 end
