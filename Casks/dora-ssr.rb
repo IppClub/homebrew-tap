@@ -1,6 +1,6 @@
 cask "dora-ssr" do
   version "1.10.3"
-  sha256 "6f157a8adb19ff9a896d0b191ce3fe5a6abfc242bd636695176c19f68fa9309c"
+  sha256 "831dbfd6f6b42133adf4de5d3552ab74033d6f1cebbcc5705c27735d577a8145"
 
   url "https://github.com/IppClub/Dora-SSR/releases/download/v#{version}/dora-ssr-v#{version}-macos-arm64.zip"
   name "Dora SSR"
