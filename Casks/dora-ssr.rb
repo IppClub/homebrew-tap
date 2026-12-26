@@ -2,8 +2,8 @@ cask "dora-ssr" do
   arch arm: "arm64", intel: "x86_64"
 
   version "1.10.4"
-  sha256 arm:   "edd81dcdc904a8a66dc3107d5ab96de329e6465e3289fd1c77d6b49c22c7c7ae",
-         intel: "85c91aad17e9ad09561a24135283f3ca7b8799c2f3df4f8a8dab10d0c8109f42"
+  sha256 arm:   "c810a837cd5b8c9ff7d7f22c96ab3a1c838e14f7d2adbefdad04937dc301b210",
+         intel: "428ef70b8ac8841131096d6915a49d894e913a3c933d42203b4f46df89701242"
 
   url "https://github.com/IppClub/Dora-SSR/releases/download/v#{version}/dora-ssr-v#{version}-macos-#{arch}.zip"
   name "Dora SSR"
